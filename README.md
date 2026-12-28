@@ -1,3 +1,5 @@
+![Velin Releases. Velin for macOS.](.github/brand/preview.png)
+
 # Velin releases
 
 Builds of [Velin](https://velin.md): your notes and data, beautifully.
